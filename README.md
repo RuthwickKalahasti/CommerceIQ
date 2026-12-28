@@ -221,8 +221,8 @@ src/ml/                     ML profiling, training and evaluation
 src/ai/                     Retrieval, provider, SQL guards, MCP, graph and tests
 sql/                        Gold and analytical SQL definitions
 docs/knowledge_base/        Business definitions and safety rules
-scripts/                    Bootstrap, release and diagnostics
-reports/                    Generated audit/evaluation evidence (selected files only in Git)
+scripts/                    Bootstrap and repository scan
+reports/                    Generated audit/evaluation evidence, excluded from Git
 models/                     Locally generated artifacts, excluded from Git
 data/                       Local raw and processed data, excluded from Git
 compose.yaml                Database service
@@ -246,7 +246,7 @@ requirements-lock-windows.txt  Windows environment snapshot
 
 The reported results derive from developer-supplied terminal outputs and acceptance checks on 28 December 2026, cross-checked with the uploaded source/configuration inspection. They were not independently rerun while preparing this documentation. Run the scripts to regenerate local data, reports and model files. Measured pipeline execution timings do not measure the time saved by AI assistance; no manual-development control baseline was collected.
 
-Source attribution: Olist dataset; respective open-source Python and database dependencies. A repository license has not yet been selected. Do not assume permission to redistribute dataset files or model artifacts. No GitHub publication or public service deployment is claimed.
+Source attribution: Olist dataset; respective open-source Python and database dependencies. The source repository and [v1.0.0-rc.1 pre-release](https://github.com/RuthwickKalahasti/CommerceIQ/releases/tag/v1.0.0-rc.1) are public. This is not a public application deployment. Do not assume permission to redistribute dataset files or model artifacts.
 
 ## License and third-party data
 

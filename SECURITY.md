@@ -102,7 +102,7 @@ reports/ai/live_llm_evaluation.json
 reports/release/bootstrap_inspection.txt
 ```
 
-The inspected Git ignore also excludes multiple internal evaluation, backup and incident files. Some aggregate reports are intended to remain candidates; manually review their contents and dataset terms. Do not assume ignore rules remove previously tracked files.
+The inspected Git ignore also excludes multiple internal evaluation, backup and incident files. All generated reports are excluded from public Git history at the audited release; regenerate them locally. Review contents and dataset terms before any future redistribution. Do not assume ignore rules remove previously tracked files.
 
 ```powershell
 git check-ignore .env .env.ai
@@ -110,7 +110,7 @@ git status --short
 git ls-files --others --exclude-standard
 ```
 
-The preliminary candidate scan reported 173 files scanned and three local secret variables checked, with no findings reported. It preceded these new docs; it must be repeated and reviewed before staging/publishing. Scanners can miss encoded credentials, accidental identifiers and contextual leaks. If an actual credential was exposed, revoke/rotate it with its provider and remove it from any committed history before publication.
+The preliminary candidate scan reported 173 files scanned and three local secret variables checked, with no findings reported. A subsequent developer-run scan reported 147 candidates scanned, three secret variables checked, zero findings, zero large files and zero skipped files before further exclusions. The independent publication audit confirmed no tracked credential files, datasets, reports or model binaries in the 92-file release tree, and verified noreply commit metadata. This does not establish absence of all secrets; repeat the scan and manually review before future publication. Scanners can miss encoded credentials, accidental identifiers and contextual leaks. If an actual credential was exposed, revoke/rotate it with its provider and remove it from any committed history before publication.
 
 ## Data sent to external services
 

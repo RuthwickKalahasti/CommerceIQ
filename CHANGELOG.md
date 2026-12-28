@@ -1,8 +1,12 @@
 # Changelog
 
-CommerceIQ uses a proposed release-candidate identifier. This document records observed implementation milestones, not a Git tag or published release history.
+CommerceIQ records observed implementation milestones and public release history. The original release tag is preserved.
 
-## [1.0.0-rc.1] — 2026-12-28 (local release candidate)
+## Unreleased — documentation corrections (2026-12-29)
+
+- Clarify public release status, MIT licensing, dataset/report exclusions and recorded repository audit; no application changes.
+
+## [1.0.0-rc.1] — 2026-12-28 UTC (published pre-release)
 
 ### Added
 
@@ -52,16 +56,16 @@ CommerceIQ uses a proposed release-candidate identifier. This document records o
 - The assistant depends on external Gemini availability for live questions; latency and transient server errors occur.
 - Local single-user demo, no verified production authentication, remote hosting, secret manager, continuous monitoring, or deployment SLA.
 - Fresh bootstrap has been prepared but not verified independently on a clean machine.
-- Local deployment is not a public/cloud deployment. No GitHub commit, push, tag or published release is claimed here.
+- Local deployment is not a public/cloud deployment. The source code was published as [v1.0.0-rc.1](https://github.com/RuthwickKalahasti/CommerceIQ/releases/tag/v1.0.0-rc.1).
 
 ## Unreleased / publication checklist
 
 - [x] Local existing-installation and local Docker acceptance recorded.
 - [x] Create release documentation package from verified console evidence and inspected configuration.
-- [ ] Extract/review the documentation in the actual project repository.
-- [ ] Re-run candidate and secret scan after documentation additions; manually inspect staged files.
-- [ ] Decide license and dataset redistribution conditions.
+- [x] Extract/review the documentation in the actual project repository.
+- [x] Developer recorded a final candidate scan (147 files, zero findings) and staging review before final exclusions.
+- [x] MIT for original code; third-party data terms remain separate.
 - [ ] Add reviewed, redacted dashboard screenshots if desired.
 - [ ] Independently validate a clean installation and full regression.
-- [ ] Obtain maintainer approval to commit, create remote, push and tag.
+- [x] Maintainer published initial commit and pre-release; read-only audit confirmed public contents.
 - [ ] Consider separate production hardening only if publicly hosting the application.

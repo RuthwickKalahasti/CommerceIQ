@@ -202,15 +202,15 @@ Optional live evaluation:
 
 This runs 12 developer-authored questions against the external API. Review the outputs, limitations and provider charges; passing does not certify answer accuracy for all questions.
 
-## 6. Release handoff (local only)
+## 6. Release handoff and future updates
 
 1. Review the five documentation files and confirm gitignore continues to exclude real credentials, raw data, binary models, individual predictions, private logs and incident snapshots.
-2. Re-run the repository security scan and manually inspect all Git candidates. The earlier scan was performed before these documents were added. Do not commit raw bootstrap inspection text or secrets.
+2. Re-run the repository security scan and manually inspect all Git candidates. The developer recorded a subsequent 147-candidate scan with zero findings before final exclusions; repeat the scan for future changes. Do not commit raw bootstrap inspection text or secrets.
 3. Confirm `.env.example` and `.env.ai.example` are placeholders only and are not ignored. Confirm the actual private files are ignored.
 4. Resolve code/data licensing and review any evidence included in a public repository.
-5. Verify a clean installation in an isolated environment before claiming one. Decide whether to publish only after review.
+5. Verify a clean installation in an isolated environment before claiming one; review any future publication changes.
 
-No GitHub creation, commit, push, release tag or public hosting is part of this documentation delivery.
+The source repository and `v1.0.0-rc.1` pre-release have been published. Public code hosting is distinct from public application hosting; the application remains locally validated only.
 
 ## Troubleshooting quick reference
 

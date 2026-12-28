@@ -44,7 +44,7 @@ flowchart LR
 | LLM and graph | REST provider connectivity, typed JSON plans, LangGraph routes, grounded row rendering and audit |
 | Verification | SQL, MCP, orchestration, live questions, monitoring and consolidated regression |
 | Deployment | Nonroot Linux container, health checks, MCP environment fix, seven-page acceptance |
-| Release | Pinned dependencies, candidate scan, safe bootstrap Check, docs packaging. Publication pending |
+| Release | Pinned dependencies, candidate scan, safe bootstrap Check, docs packaging. Public pre-release published and repository independently inspected |
 
 ### Data lineage and timings
 
@@ -269,3 +269,7 @@ The monitoring snapshot identified 12 live-evaluation requests, five other provi
 - Evaluated experimental forecasting, anomaly detection and delivery-risk models with chronological holdouts and explicit baseline comparisons; containerized the dashboard and validated local Windows and Docker operation.
 
 These are portfolio engineering claims, not commercial production achievements or measured productivity savings. Be ready to explain and reproduce the concepts during interviews.
+
+## Public release audit (29 December 2026 IST)
+
+The public `v1.0.0-rc.1` tag and initial main commit were identical (`bc51dc5fde80adb9e59297604638457293e83742`). An independent connector/browser review confirmed 92 published files, public visibility, 20 topics, MIT and third-party notices, all six Mermaid diagrams rendered, internal documentation targets, one reachable initial commit with GitHub noreply author and committer metadata, no tracked datasets, generated reports, model binaries or credential files, and pre-release status. This was a publication audit, not a fresh runtime, security or ML evaluation. The original release tag is retained; documentation corrections belong on main.
