@@ -1,0 +1,31 @@
+services:
+  app:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: commerceiq-app:1.0.0-rc.1
+    container_name: commerceiq_app
+    restart: "no"
+    init: true
+    depends_on:
+      postgres:
+        condition: service_healthy
+    environment:
+      POSTGRES_HOST: postgres
+      POSTGRES_PORT: "5432"
+    ports:
+      - "127.0.0.1:8504:8501"
+    volumes:
+      - ./.env:/app/.env:ro
+      - ./.env.ai:/app/.env.ai:ro
+      - ./reports:/app/reports:ro
+      - commerceiq_app_logs:/app/logs
+    security_opt:
+      - no-new-privileges:true
+    cap_drop:
+      - ALL
+    mem_limit: 2g
+    cpus: 2.0
+
+volumes:
+  commerceiq_app_logs:

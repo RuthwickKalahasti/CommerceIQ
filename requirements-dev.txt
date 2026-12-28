@@ -1,0 +1,8 @@
+# CommerceIQ development dependencies
+-r requirements.txt
+
+pytest==9.2.0
+pytest-cov==7.1.0
+ruff==0.17.8
+jupyterlab==4.7.0
+ipykernel==7.4.0

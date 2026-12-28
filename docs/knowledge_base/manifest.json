@@ -1,0 +1,62 @@
+[
+  {
+    "id": "business_overview",
+    "title": "CommerceIQ Business Overview",
+    "file": "business_overview.md"
+  },
+  {
+    "id": "financial_metrics",
+    "title": "Financial Metrics and GMV",
+    "file": "financial_metrics.md"
+  },
+  {
+    "id": "order_metrics",
+    "title": "Order and Cancellation Metrics",
+    "file": "order_metrics.md"
+  },
+  {
+    "id": "customer_metrics",
+    "title": "Customer Intelligence and RFM",
+    "file": "customer_metrics.md"
+  },
+  {
+    "id": "product_seller_metrics",
+    "title": "Product and Seller Analytics",
+    "file": "product_seller_metrics.md"
+  },
+  {
+    "id": "logistics_metrics",
+    "title": "Logistics and Delivery Performance",
+    "file": "logistics_metrics.md"
+  },
+  {
+    "id": "review_metrics",
+    "title": "Customer Reviews and Satisfaction",
+    "file": "review_metrics.md"
+  },
+  {
+    "id": "data_quality",
+    "title": "Data Quality and Reconciliation",
+    "file": "data_quality.md"
+  },
+  {
+    "id": "forecasting",
+    "title": "Sales Forecasting Results and Limitations",
+    "file": "forecasting.md"
+  },
+  {
+    "id": "anomaly_detection",
+    "title": "Business Anomaly Detection",
+    "file": "anomaly_detection.md"
+  },
+  {
+    "id": "delivery_risk",
+    "title": "Delivery Risk Classification",
+    "file": "delivery_risk.md"
+  },
+  {
+    "id": "security_rules",
+    "title": "AI Security and Answering Rules",
+    "file": "security_rules.md"
+  }
+]
